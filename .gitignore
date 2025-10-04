@@ -1,0 +1,13 @@
+# Eclipse workspace
+.metadata/
+
+# Arquivos compilados
+bin/
+build/
+
+# Configuração do Tomcat local (opcional)
+*.war
+*.class
+
+# Variáveis de ambiente
+.env
